@@ -1,0 +1,6 @@
+{
+  "name": "MahaGlow Beauty Studio",
+  "description": "An elegant, premium beauty studio landing page and booking system featuring high-end salon treatments, professional stylist profiles, and immersive virtual consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

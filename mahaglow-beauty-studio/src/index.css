@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-primary: #8a4853;
+  --color-primary-light: #a6606b;
+  --color-secondary: #70585b;
+  --color-accent: #f8d8db;
+  --color-accent-dark: #755d5f;
+  --color-gold: #c39b62;
+  --color-dark: #1a1c1c;
+  --color-light: #f9f9f9;
+  
+  --shadow-ambient: 0 4px 20px rgba(183, 110, 121, 0.08);
+  --shadow-ambient-lg: 0 10px 30px rgba(183, 110, 121, 0.12);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #d7c1c3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8a4853;
+}
